@@ -1,0 +1,54 @@
+# Keil MDK
+*.uvguix.*
+*.scvd
+*.uvprojx
+*.uvoptx
+*.uvproj
+*.uvopt
+*.dep
+*.crf
+*.d
+*.o
+*.O
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.build_log.htm
+*.lnp
+*.lst
+*.map
+*.iex
+*.m51
+*.tra
+*.sct
+*.tmp
+JLinkLog.txt
+JLinkSettings.ini
+
+# Debug config
+DebugConfig/
+*.dbgconf
+
+# Object / listing / output directories
+Listings/
+Objects/
+Output/
+out/
+build/
+Debug/
+Release/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+.claude/
